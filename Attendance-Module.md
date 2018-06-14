@@ -37,6 +37,8 @@ attendance_id   student_id  standard_id     division_id   is_present     date
 4                          15                  21                     11                 false              28/07/2018 
 
 
+***
+
 Get Students API: (We have to pass standard id, division id and date)
 api/students/attendance?standard=21&division=11&date=28/07/2018
 
