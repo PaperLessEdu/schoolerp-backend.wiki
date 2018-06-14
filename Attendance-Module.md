@@ -10,12 +10,11 @@
 
 # Get Attendance Api
 
-`curl -X GET \
-  'http://localhost:9090/attendance?standard=21&division=11&date=2018-05-04' \
+curl -X GET \
+  'http://dev.cloudscripts.co.in:8081/schoolManagement/attendance?standard=21&division=11&date=2018-05-04' \
   -H 'Cache-Control: no-cache' \
   -H 'Content-Type: application/json' \
-  -H 'Postman-Token: 7afc83cc-d137-4a3d-9a9b-d7fadff1c039' \
-  -d '{"date":"2018-01-01","is_present":false,"standard":12,"division":6,"studentIds":[20]}'`
+  -H 'Postman-Token: 31117e5a-6ac4-41c4-a304-ad97be686a62'
 ***
 PFB API and DB details we need for attendance. If you have any suggestions we will change it.
 
